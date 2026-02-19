@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<!-- saved from url=(0064)file:///C:/Users/MIZERO%20TSS/Desktop/L3SWDPROJECT/function.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <title>Digital Clock</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            font-family: Arial, sans-serif;
+            background: #111;
+            color: #00ffcc;
+            font-size: 60px;
+        }
+    </style>
+</head>
+<body>
+
+<div id="clock">06:30:26 PM</div>
+
+<script>
+function showTime() {
+    let date = new Date();
+
+    let hours = date.getHours();
+    let minutes = date.getMinutes();
+    let seconds = date.getSeconds();
+    let ampm = "AM";
+
+    if (hours >= 12) {
+        ampm = "PM";
+        if (hours > 12) hours -= 12;
+    }
+
+    if (hours === 0) {
+        hours = 12;
+    }
+
+    hours = hours < 10 ? "0" + hours : hours;
+    minutes = minutes < 10 ? "0" + minutes : minutes;
+    seconds = seconds < 10 ? "0" + seconds : seconds;
+
+    document.getElementById("clock").innerHTML =
+        hours + ":" + minutes + ":" + seconds + " " + ampm;
+}
+
+setInterval(showTime, 1000);
+showTime();
+</script>
+
+
+
+</body></html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h1>javascript function</h1>
+        <h2>The bind()Method</h2>
+        <p>This example creats2 objects (person and member).</p>
+		<p>The members objest borrows the fullname method from person:</p>
+        <p id="demo"></p>
+        <script>
+            //Create person object
+            const person={
+			firstName:"john",
+			lastName:"Deo",
+			fullName:fuction()
+			{
+			return this.firstName +""+ this.lastName;
+			}
+			}
+			//Create member object
+            const member={
+			firstName:"Hege",
+			lastName:"Nilsen",
+			}
+			//bind the fullName Method to the member object
+			let fullName=person.fullName.bind(member);
+			document.getElementById("demo").innerHTML=fullName();
+        </script>
+    </body>
+</html>

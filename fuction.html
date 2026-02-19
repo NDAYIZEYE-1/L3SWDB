@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+      <html>
+       <body>
+        <h1>JavaScript function</h1>
+        <h2>SetInterval () with a callback</h2>
+        <p>Using setInterval () to display the time every second(1000 milliseconds)</p>
+        <h1 id="demo"></h1>
+        <script>
+        setInterval(myFunction, 1000) ;
+         function myFunction() {
+        let d=new Date();
+        ducument.getElementById("demo").innerHTML=d.getHours()+":"+
+              d.getMinutes()+":"+ d.getSeconds();
+        }
+        </script>
+       </body>
+       </html>
